@@ -1,0 +1,49 @@
+{
+  "name": "narayan",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@heyputer/puter.js": "^2.2.10",
+    "axios": "^1.13.5",
+    "cheerio": "^1.2.0",
+    "cors": "^2.8.6",
+    "docx": "^9.5.3",
+    "dotenv": "^17.3.1",
+    "duck-duck-scrape": "^2.2.7",
+    "express": "^5.2.1",
+    "form-data": "^4.0.5",
+    "github-markdown-css": "^5.9.0",
+    "google-it": "^1.6.4",
+    "googleapis": "^171.4.0",
+    "googlethis": "^1.8.0",
+    "mammoth": "^1.11.0",
+    "marked": "^17.0.3",
+    "node-cron": "^4.2.1",
+    "openai": "^6.22.0",
+    "pdf-parse": "^2.4.5",
+    "pdfkit": "^0.17.2",
+    "puppeteer": "^24.37.5",
+    "puter": "^1.0.0",
+    "qrcode-terminal": "^0.12.0",
+    "rss-parser": "^3.13.0",
+    "socket.io": "^4.8.3",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7",
+    "whatsapp-web.js": "^1.34.6",
+    "whois": "^2.16.1",
+    "youtube-dl-exec": "^3.1.1",
+    "yt-search": "^2.13.1"
+  }
+}
